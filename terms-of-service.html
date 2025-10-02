@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service | Whistler Lights</title>
+    <meta name="description" content="Please read our terms of service before using our website or engaging our services. Based in Whistler, BC.">
+    <meta property="og:title" content="Terms of Service | Whistler Lights">
+    <meta property="og:description" content="Please read our terms of service before using our website or engaging our services.">
+    <meta property="og:image" content="https://res.cloudinary.com/dvdxbzv6a/image/upload/v1756584703/ChatGPT_Image_Aug_6_2025_06_28_31_PM_fdgk6t.png">
+    <link rel="icon" href="https://res.cloudinary.com/dvdxbzv6a/image/upload/v1759370983/whistlerlightsfavicon_lhtjk0.png" type="image/png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased">
+    <div id="sparkle-container" class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none z-10"></div>
+    <header id="header" class="fixed w-full top-0 z-50 header-top">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="/">
+                <img src="https://res.cloudinary.com/dvdxbzv6a/image/upload/v1756506744/WhistlerLightsBlacktrans_fikcuk.png" alt="Whistler Lights Logo" id="header-logo" class="h-16 w-auto">
+            </a>
+            <div class="hidden md:flex space-x-8 items-center">
+                <div class="relative group">
+                    <a href="/#services" class="text-gray-300 hover:text-yellow-400 transition flex items-center py-2">
+                        Services
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </a>
+                    <div class="absolute bg-gray-800 rounded-md shadow-lg py-2 w-56 dropdown-menu">
+                        <a href="/residential" class="block px-4 py-2 text-gray-300 hover:bg-gray-700 hover:text-yellow-400">Residential Services</a>
+                        <a href="/commercial" class="block px-4 py-2 text-gray-300 hover:bg-gray-700 hover:text-yellow-400">Commercial Services</a>
+                        <a href="/property-management" class="block px-4 py-2 text-gray-300 hover:bg-gray-700 hover:text-yellow-400">Property Management</a>
+                        <a href="/weddings-events" class="block px-4 py-2 text-gray-300 hover:bg-gray-700 hover:text-yellow-400">Weddings & Events</a>
+                        <a href="/interior-decor" class="block px-4 py-2 text-gray-300 hover:bg-gray-700 hover:text-yellow-400">Interior Decor</a>
+                    </div>
+                </div>
+                <a href="/#about" class="text-gray-300 hover:text-yellow-400 transition">About</a>
+                <a href="/#gallery" class="text-gray-300 hover:text-yellow-400 transition">Showcase Work</a>
+                <a href="/#faq" class="text-gray-300 hover:text-yellow-400 transition">FAQ</a>
+                <a href="tel:604-907-1640" class="text-gray-300 hover:text-yellow-400 transition">604-907-1640</a>
+                <a href="/#contact" class="bg-yellow-400 text-gray-900 font-bold py-2 px-6 rounded-md hover:bg-yellow-500 transition">Free Estimate</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-white" aria-label="Open menu" aria-expanded="false">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+              <div>
+                  <button id="mobile-services-toggle" class="w-full text-left flex justify-between items-center py-2 text-gray-300 hover:text-yellow-400">
+                      <span>Services</span>
+                      <svg class="w-4 h-4 transition-transform duration-300" id="mobile-services-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                  </button>
+                  <div id="mobile-services-dropdown" class="hidden pl-4">
+                      <a href="/residential" class="block py-2 text-gray-300 hover:text-yellow-400">Residential Services</a>
+                      <a href="/commercial" class="block py-2 text-gray-300 hover:bg-gray-700 hover:text-yellow-400">Commercial Services</a>
+                      <a href="/property-management" class="block py-2 text-gray-300 hover:bg-gray-700 hover:text-yellow-400">Property Management</a>
+                      <a href="/weddings-events" class="block py-2 text-gray-300 hover:bg-gray-700 hover:text-yellow-400">Weddings & Events</a>
+                      <a href="/interior-decor" class="block py-2 text-gray-300 hover:text-yellow-400">Interior Decor</a>
+                  </div>
+              </div>
+              <a href="/#about" class="block py-2 text-gray-300 hover:text-yellow-400">About</a>
+              <a href="/#gallery" class="block py-2 text-gray-300 hover:text-yellow-400">Showcase Work</a>
+              <a href="/#faq" class="block py-2 text-gray-300 hover:text-yellow-400">FAQ</a>
+              <div class="mt-4 space-y-2">
+                  <a href="/#contact" class="block w-full text-center bg-yellow-400 text-gray-900 font-bold py-3 px-6 rounded-md hover:bg-yellow-500 transition">Free Estimate</a>
+                  <a href="tel:604-907-1640" class="block w-full text-center bg-transparent border-2 border-yellow-400 text-yellow-400 font-bold py-3 px-6 rounded-md hover:bg-yellow-400 hover:text-gray-900 transition">Call Us Now</a>
+              </div>
+        </div>
+    </header>
+    <main class="py-20">
+        <div class="container mx-auto px-6 max-w-4xl pt-16">
+            <h1 class="font-heading text-4xl md:text-5xl text-yellow-400 mb-8" tabindex="-1">Terms of Service</h1>
+            <div class="text-gray-300 space-y-4">
+                <h3 class="font-bold text-xl text-white">1. Terms</h3>
+                <p>By accessing the website at https://www.whistlerlights.ca/, you are agreeing to be bound by these terms of service, all applicable laws and regulations, and agree that you are responsible for compliance with any applicable local laws. If you do not agree with any of these terms, you are prohibited from using or accessing this site. The materials contained in this website are protected by applicable copyright and trademark law.</p>
+                <h3 class="font-bold text-xl text-white mt-6">2. Use License</h3>
+                <p>Permission is granted to temporarily download one copy of the materials (information or software) on Whistler Lights' website for personal, non-commercial transitory viewing only. This is the grant of a license, not a transfer of title, and under this license you may not: modify or copy the materials; use the materials for any commercial purpose, or for any public display (commercial or non-commercial); attempt to decompile or reverse engineer any software contained on Whistler Lights' website; remove any copyright or other proprietary notations from the materials; or transfer the materials to another person or "mirror" the materials on any other server. This license shall automatically terminate if you violate any of these restrictions and may be terminated by Whistler Lights at any time. Upon terminating your viewing of these materials or upon the termination of this license, you must destroy any downloaded materials in your possession whether in electronic or printed format.</p>
+                <h3 class="font-bold text-xl text-white mt-6">3. Disclaimer</h3>
+                <p>The materials on Whistler Lights' website are provided on an 'as is' basis. Whistler Lights makes no warranties, expressed or implied, and hereby disclaims and negates all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights. Further, Whistler Lights does not warrant or make any representations concerning the accuracy, likely results, or reliability of the use of the materials on its website or otherwise relating to such materials or on any sites linked to this site.</p>
+                <h3 class="font-bold text-xl text-white mt-6">4. Limitations</h3>
+                <p>In no event shall Whistler Lights or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption) arising out of the use or inability to use the materials on Whistler Lights' website, even if Whistler Lights or a Whistler Lights authorized representative has been notified orally or in writing of the possibility of such damage. Because some jurisdictions do not allow limitations on implied warranties, or limitations of liability for consequential or incidental damages, these limitations may not apply to you.</p>
+                <h3 class="font-bold text-xl text-white mt-6">5. Governing Law</h3>
+                <p>These terms and conditions are governed by and construed in accordance with the laws of British Columbia, Canada and you irrevocably submit to the exclusive jurisdiction of the courts in that State or location.</p>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-black py-16">
+        <div class="container mx-auto px-6 text-gray-400">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+                <div>
+                    <img src="https://res.cloudinary.com/dvdxbzv6a/image/upload/v1756506744/WhistlerLightsBlacktrans_fikcuk.png" alt="Whistler Lights Logo" id="footer-logo" class="h-16 w-auto mb-4 mx-auto md:mx-0">
+                    <p>Crafting magical experiences with light. We are the Sea-to-Sky's dedicated specialists for holidays, events, and year-round outdoor living, bringing your vision to life with professional artistry and mountain-tested expertise.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg text-white mb-4">Navigate</h3>
+                    <ul>
+                        <li class="mb-2"><a href="/#services" class="hover:text-yellow-400 transition">Services</a></li>
+                        <li class="mb-2"><a href="/interior-decor" class="hover:text-yellow-400 transition">Interior Decor</a></li>
+                        <li class="mb-2"><a href="/#about" class="hover:text-yellow-400 transition">About Us</a></li>
+                        <li class="mb-2"><a href="/#gallery" class="hover:text-yellow-400 transition">Showcase Work</a></li>
+                        <li class="mb-2"><a href="/#faq" class="hover:text-yellow-400 transition">FAQ</a></li>
+                        <li class="mb-2"><a href="/#contact" class="hover:text-yellow-400 transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg text-white mb-4">Contact Us</h3>
+                    <p class="mb-2">
+                        <a href="tel:604-907-1640" class="hover:text-yellow-400 transition">604-907-1640</a>
+                    </p>
+                    <p class="mb-4">
+                        <a href="mailto:info@whistlerlights.ca" class="hover:text-yellow-400 transition">info@whistlerlights.ca</a>
+                    </p>
+                    <div class="flex justify-center md:justify-start space-x-6">
+                        <a href="https://www.facebook.com/profile.php?id=61579592087197" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="text-gray-400 hover:text-white">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" /></svg>
+                            <span class="sr-only">Facebook</span>
+                        </a>
+                        <a href="https://www.instagram.com/whistlerlights" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="text-gray-400 hover:text-white">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.048-1.067-.06-1.407-.06-4.123v-.08c0-2.643.012-2.987.06-4.043.049 1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.24 2 11.875 2h.08c.443 0 .86.004 1.222.007.317.002.63.006.928.008.362.002.729.003 1.095.003h.082zM12 0c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.358-.2 6.78-2.618 6.98-6.98.059-1.281.073-1.689.073-4.948s-.014-3.667-.072-4.947c-.2-4.358-2.618-6.78-6.98-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.88 1.44 1.44 0 000-2.88z" clip-rule="evenodd" /></svg>
+                            <span class="sr-only">Instagram</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-800 pt-8 text-center text-sm">
+                <p>Proudly serving the Sea-to-Sky corridor and Metro Vancouver.</p>
+                <p class="mt-2">&copy; <span id="year"></span> Whistler Lights. All Rights Reserved.</p>
+                <div class="mt-4 space-x-4">
+                    <a href="/privacy-policy" class="text-xs hover:text-yellow-400 transition">Privacy Policy</a>
+                    <span class="text-xs">&middot;</span>
+                    <a href="/terms-of-service" class="text-xs hover:text-yellow-400 transition">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div id="lightbox">
+        <button id="lightbox-close" class="lightbox-btn" aria-label="Close image viewer">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+        <button id="lightbox-prev" class="lightbox-btn" aria-label="Previous image">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+        </button>
+        <img src="" alt="Enlarged gallery image">
+        <button id="lightbox-next" class="lightbox-btn" aria-label="Next image">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+        </button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
